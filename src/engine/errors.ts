@@ -22,6 +22,8 @@ const RULES: [RegExp, ErrorKey][] = [
   [/video-password|password.protected|protected by a password|wrong password|incorrect password/i, 'password'],
   [/unsupported url|is not a valid url/i, 'unsupported'],
   [/requested format is not available/i, 'format'],
+  // Cloudflare engeli de 403 doner; 'forbidden'dan once gelmeli, cozumu farkli (tarayici taklidi).
+  [/cloudflare|anti-bot challenge|generic:impersonate/i, 'cloudflare'],
   [/HTTP Error 403/i, 'forbidden'],
   [/HTTP Error 429|too many requests/i, 'rateLimited'],
   [/proxy/i, 'proxy'],

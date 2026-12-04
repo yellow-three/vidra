@@ -16,6 +16,12 @@ describe('friendlyError', () => {
       .toContain('İnternete');
   });
 
+  it('Cloudflare 403 hatasinda tarayici taklidini onerir', () => {
+    const raw = 'ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"';
+    expect(errorKind(raw)).toBe('cloudflare');
+    expect(friendlyError(raw).message).toContain('Tarayıcı taklidi');
+  });
+
   it('403 hatasinda yt-dlp guncellemesini onerir', () => {
     expect(friendlyError('ERROR: unable to download video data: HTTP Error 403: Forbidden').message).toContain('güncelleyip');
   });

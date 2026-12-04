@@ -569,6 +569,7 @@ const en: Messages = {
     password: 'The video is password protected. Enter the password and try again.',
     unsupported: 'yt-dlp does not support this link. Paste the link of the video page or playlist.',
     format: 'The chosen format is not available for this video. Pick another quality.',
+    cloudflare: 'The site blocked the download with Cloudflare bot protection (403). Set "Browser impersonation" to Chrome in Settings > Network and account and try again.',
     forbidden: 'YouTube refused the download (403). Update yt-dlp in Settings and try again.',
     rateLimited: 'YouTube is temporarily blocking requests. Wait a while or use cookies.',
     proxy: 'Could not connect to the proxy. Check the proxy address in Settings.',
