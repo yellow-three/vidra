@@ -570,6 +570,7 @@ const tr = {
     password: 'Video şifreli. Şifreyi girip tekrar deneyin.',
     unsupported: 'yt-dlp bu linki desteklemiyor. Video sayfasının ya da oynatma listesinin linkini yapıştırın.',
     format: 'Seçilen format bu video için yok. Başka bir kalite seçin.',
+    cloudflare: 'Site, Cloudflare bot korumasıyla indirmeyi engelledi (403). Ayarlar > Ağ ve hesap bölümünden "Tarayıcı taklidi"ni Chrome yapıp tekrar deneyin.',
     forbidden: 'YouTube indirmeyi reddetti (403). Ayarlar\'dan yt-dlp\'yi güncelleyip tekrar deneyin.',
     rateLimited: 'YouTube çok fazla istek aldığı için geçici olarak engelledi. Bir süre bekleyin veya çerez kullanın.',
     proxy: 'Proxy\'ye bağlanılamadı. Ayarlar\'daki proxy adresini kontrol edin.',
